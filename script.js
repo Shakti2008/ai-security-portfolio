@@ -16,7 +16,7 @@ if (menu && links) {
     setOpen(false);
     if (menu.getClientRects().length) menu.focus();
   }));
-  window.matchMedia('(max-width:700px)').addEventListener('change', () => setOpen(false));
+  window.matchMedia('(max-width:1100px)').addEventListener('change', () => setOpen(false));
 }
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
